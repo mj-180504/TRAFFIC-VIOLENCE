@@ -1,0 +1,182 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# FastAPI & Uvicorn
+*.log
+*.pot
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.env.local
+.env.*.local
+
+# Environment variables
+.env
+.env.development
+.env.production
+.env.test
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+postgresql.conf
+pg_hba.conf
+
+# Video & Media Files
+uploads/
+videos/
+violations/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.flv
+*.wmv
+*.m4v
+
+# YOLO & ML Models
+*.pt
+*.pth
+*.weights
+yolov8*
+models/weights/
+*.onnx
+
+# OCR & Tesseract
+tesseract/
+*.traineddata
+
+# Node.js
+node_modules/
+npm-debug.log
+npm-error.log
+yarn-error.log
+yarn.lock
+package-lock.json
+dist/
+
+# Vite
+.vite/
+
+# Build files
+*.tsbuildinfo
+*.suo
+*.user
+.cache/
+.parcel-cache/
+
+# AWS & Cloud
+.aws/
+*.pem
+*.key
+credentials.json
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+.turbo/
+
+# OS Files
+.DS_Store
+Thumbs.db
+.Thumbs.db
+
+# Docker
+docker-compose.override.yml
+
+# Coverage
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Celery
+celerybeat-schedule
+
+# SageMath parsed files
+.sage.py
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Pytest
+.pytest_cache/
+
+# Local development
+local_settings.py
+settings_local.py
+
+# Mac OS
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+.Xauthority
+.Xdefaults
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Testing
+test-output/
+test-results/
+coverage/
+
+# Logs
+logs/
+*.log
+
+# Cache directories
+.cache/
+cache/
+
+# Performance monitoring
+*.prof
+*.cProfile
